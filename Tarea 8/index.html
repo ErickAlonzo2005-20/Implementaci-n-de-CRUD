@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estudiantes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <h1> Tabla de Estudiantes</h1>
+
+     
+      <section class="form">
+        <form class="form-data" id="formEstudiante">
+          <input type="text" placeholder="Nombre" id="nombre" />
+          <input type="text" placeholder="Apellido" id="apellido" />
+          <input type="text" placeholder="Telefono" id="telefono" />
+          <input type="text" placeholder="Carrera" id="carrera" />
+
+          <button class="form__btn" type="submit">Guardar</button>
+          <button type="button" id="btnActualizar" style="display:none;">
+            Actualizar
+          </button>
+        </form>
+      </section>
+
+      
+      <section class="data">
+        <button class="btn-show" id="btnMostrar">Mostrar</button>
+
+        <section class="content">
+          <table class="data-table">
+            <thead class="thead">
+              <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Telefono</th>
+                <th>Carrera</th>
+                <th>Acciones</th>
+              </tr>
+              
+            </thead>
+            <tbody class="tbody" id="tablaDatos"></tbody>
+          </table>
+        </section>
+      </section>
+
+      
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
